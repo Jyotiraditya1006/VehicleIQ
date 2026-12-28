@@ -1,4 +1,4 @@
-# ⚡ VehicleIQ — Real-Time Vehicle Health Prediction System
+ ⚡ VehicleIQ — Real-Time Vehicle Health Prediction System
 
 > **AI-powered vehicle health prediction system that learns from a user's personal driving behaviour via OBD-II sensor data and predicts component failures before they happen, in plain language.**
 
@@ -165,4 +165,4 @@ Developed by **Jyotiraditya Patil** as a Final-Year Computer Science (AI/ML) Pro
 
 ## Live  demo
 
-**[Live demo](https://vehicleiq-frost.vercel.app)**
+**[Live demo](https://vehicleiq-fros-t.vercel.app)**
