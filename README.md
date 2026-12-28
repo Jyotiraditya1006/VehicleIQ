@@ -160,3 +160,9 @@ python test_phase4.py
 
 ## 📜 License
 Developed by **Jyotiraditya Patil** as a Final-Year Computer Science (AI/ML) Project. Licensed under MIT.
+
+---
+
+## Live  demo
+
+**[Live demo](https://vehicleiq-frost.vercel.app)**
